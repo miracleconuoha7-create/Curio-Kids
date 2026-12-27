@@ -1,0 +1,124 @@
+# Curio-Kids
+A website/app built majorly to help children around the world learn in a simplified way
+First code for CurioKids 
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurioKids</title>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>CurioKids</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="programmes.html">Programmes</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section>
+            <h2>Welcome to CurioKids!</h2>
+            <p>
+                Welcome to CurioKids, where learning goes beyond
+                the classroom. Explore, discover and learn something
+                new every day!
+            </p>
+        </section>
+
+        <!-- Educational Programmes -->
+        <section>
+            <h2>Explore Our Programmes</h2>
+
+            <section>
+                <h3>Science</h3>
+                <figure>
+                    <img src="images/science.jpg"
+                         alt="Children exploring science">
+                    <figcaption>
+                        Discover the fascinating world of science.
+                    </figcaption>
+                </figure>
+                <a href="science.html">Explore Science</a>
+            </section>
+
+            <section>
+                <h3>History</h3>
+                <figure>
+                    <img src="images/history.jpg"
+                         alt="Historical learning materials">
+                    <figcaption>
+                        Discover the stories that shaped our world.
+                    </figcaption>
+                </figure>
+                <a href="history.html">Explore History</a>
+            </section>
+
+            <section>
+                <h3>Mathematics</h3>
+                <figure>
+                    <img src="images/mathematics.jpg"
+                         alt="Mathematics learning materials">
+                    <figcaption>
+                        Make numbers and problem-solving fun.
+                    </figcaption>
+                </figure>
+                <a href="mathematics.html">Explore Mathematics</a>
+            </section>
+
+            <section>
+                <h3>English</h3>
+                <figure>
+                    <img src="images/english.jpg"
+                         alt="English language learning materials">
+                    <figcaption>
+                        Improve your reading and communication skills.
+                    </figcaption>
+                </figure>
+                <a href="english.html">Explore English</a>
+            </section>
+
+        </section>
+
+        <!-- Subscription Plans -->
+        <section>
+            <h2>Choose Your Learning Plan</h2>
+
+            <ul>
+                <li>
+                    <a href="free-plan.html">Free Plan</a>
+                </li>
+                <li>
+                    <a href="monthly-plan.html">Monthly Plan</a>
+                </li>
+                <li>
+                    <a href="yearly-plan.html">Yearly Plan</a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer>
+        <p>
+            At CurioKids, your privacy is our priority.
+            Learn about our
+            <a href="privacy-policy.html">Privacy Policy</a>.
+        </p>
+
+        <p>&copy; 2026 CurioKids. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
